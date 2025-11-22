@@ -1,0 +1,48 @@
+[gd_scene load_steps=3 format=3 uid="uid://b7x63trvdmoe2"]
+
+[ext_resource type="Texture2D" uid="uid://d1iincd65d7xk" path="res://assets/kenney/new_plataformer_pack/Vector/Tiles/terrain_stone_block.svg" id="1_wxhah"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ivbo3"]
+size = Vector2(549.5, 28.5)
+
+[node name="StaticBody2D" type="StaticBody2D"]
+
+[node name="Bridge" type="Sprite2D" parent="."]
+texture = ExtResource("1_wxhah")
+
+[node name="Bridge2" type="Sprite2D" parent="Bridge"]
+position = Vector2(60, 0)
+texture = ExtResource("1_wxhah")
+
+[node name="Bridge3" type="Sprite2D" parent="Bridge"]
+position = Vector2(120, 0)
+texture = ExtResource("1_wxhah")
+
+[node name="Bridge4" type="Sprite2D" parent="Bridge"]
+position = Vector2(180, 0)
+texture = ExtResource("1_wxhah")
+
+[node name="Bridge5" type="Sprite2D" parent="Bridge"]
+position = Vector2(240, 0)
+texture = ExtResource("1_wxhah")
+
+[node name="Bridge6" type="Sprite2D" parent="Bridge"]
+position = Vector2(300, 0)
+texture = ExtResource("1_wxhah")
+
+[node name="Bridge7" type="Sprite2D" parent="Bridge"]
+position = Vector2(360, 0)
+texture = ExtResource("1_wxhah")
+
+[node name="Bridge8" type="Sprite2D" parent="Bridge"]
+position = Vector2(420, 0)
+texture = ExtResource("1_wxhah")
+
+[node name="Bridge9" type="Sprite2D" parent="Bridge"]
+position = Vector2(480, 0)
+texture = ExtResource("1_wxhah")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(239.25, -16.25)
+shape = SubResource("RectangleShape2D_ivbo3")
+one_way_collision = true

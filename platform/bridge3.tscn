@@ -1,0 +1,84 @@
+[gd_scene load_steps=3 format=3 uid="uid://cxcl1bpy1383c"]
+
+[ext_resource type="Texture2D" uid="uid://ce2kgbkhl8vwo" path="res://assets/kenney/new_plataformer_pack/Sprites/Tiles/Default/bridge.png" id="1_rwkna"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ivbo3"]
+size = Vector2(1096, 39)
+
+[node name="StaticBody2D" type="StaticBody2D"]
+
+[node name="Bridge" type="Sprite2D" parent="."]
+texture = ExtResource("1_rwkna")
+
+[node name="Bridge2" type="Sprite2D" parent="Bridge"]
+position = Vector2(60, 0)
+texture = ExtResource("1_rwkna")
+
+[node name="Bridge3" type="Sprite2D" parent="Bridge"]
+position = Vector2(120, 0)
+texture = ExtResource("1_rwkna")
+
+[node name="Bridge4" type="Sprite2D" parent="Bridge"]
+position = Vector2(180, 0)
+texture = ExtResource("1_rwkna")
+
+[node name="Bridge5" type="Sprite2D" parent="Bridge"]
+position = Vector2(240, 0)
+texture = ExtResource("1_rwkna")
+
+[node name="Bridge6" type="Sprite2D" parent="Bridge"]
+position = Vector2(300, 0)
+texture = ExtResource("1_rwkna")
+
+[node name="Bridge7" type="Sprite2D" parent="Bridge"]
+position = Vector2(360, 0)
+texture = ExtResource("1_rwkna")
+
+[node name="Bridge8" type="Sprite2D" parent="Bridge"]
+position = Vector2(420, 0)
+texture = ExtResource("1_rwkna")
+
+[node name="Bridge9" type="Sprite2D" parent="Bridge"]
+position = Vector2(480, 0)
+texture = ExtResource("1_rwkna")
+
+[node name="Bridge" type="Sprite2D" parent="Bridge"]
+position = Vector2(543.0003, 2)
+rotation = 0.0062074806
+texture = ExtResource("1_rwkna")
+
+[node name="Bridge2" type="Sprite2D" parent="Bridge/Bridge"]
+position = Vector2(60, 0)
+texture = ExtResource("1_rwkna")
+
+[node name="Bridge3" type="Sprite2D" parent="Bridge/Bridge"]
+position = Vector2(120, 0)
+texture = ExtResource("1_rwkna")
+
+[node name="Bridge4" type="Sprite2D" parent="Bridge/Bridge"]
+position = Vector2(180, 0)
+texture = ExtResource("1_rwkna")
+
+[node name="Bridge5" type="Sprite2D" parent="Bridge/Bridge"]
+position = Vector2(240, 0)
+texture = ExtResource("1_rwkna")
+
+[node name="Bridge6" type="Sprite2D" parent="Bridge/Bridge"]
+position = Vector2(300, 0)
+texture = ExtResource("1_rwkna")
+
+[node name="Bridge7" type="Sprite2D" parent="Bridge/Bridge"]
+position = Vector2(360, 0)
+texture = ExtResource("1_rwkna")
+
+[node name="Bridge8" type="Sprite2D" parent="Bridge/Bridge"]
+position = Vector2(420, 0)
+texture = ExtResource("1_rwkna")
+
+[node name="Bridge9" type="Sprite2D" parent="Bridge/Bridge"]
+position = Vector2(480, 0)
+texture = ExtResource("1_rwkna")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(508, -11.5)
+shape = SubResource("RectangleShape2D_ivbo3")

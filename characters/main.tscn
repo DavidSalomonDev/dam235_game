@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://bs6mnds0gb3q6"]
+
+[ext_resource type="Texture2D" uid="uid://ci6e8lnmrmi4t" path="res://assets/kenney/new_plataformer_pack/Sprites/Characters/Default/character_yellow_idle.png" id="1_f7st5"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_cnx7n"]
+radius = 39.0
+height = 106.0
+
+[node name="Main" type="CharacterBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(0, -1)
+texture = ExtResource("1_f7st5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-1, 19)
+shape = SubResource("CapsuleShape2D_cnx7n")

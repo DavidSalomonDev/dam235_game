@@ -1,0 +1,39 @@
+[gd_scene load_steps=6 format=3 uid="uid://b4veojls4s0wr"]
+
+[ext_resource type="PackedScene" uid="uid://d2l5uak3hfjo7" path="res://platform/bridge.tscn" id="1_bt44k"]
+[ext_resource type="PackedScene" uid="uid://cxcl1bpy1383c" path="res://platform/bridge3.tscn" id="2_kx6l7"]
+[ext_resource type="PackedScene" uid="uid://b7x63trvdmoe2" path="res://platform/bridge2.tscn" id="3_n46q3"]
+[ext_resource type="PackedScene" uid="uid://4q0vllxdiar5" path="res://enemies/bomb.tscn" id="4_n46q3"]
+[ext_resource type="PackedScene" uid="uid://bs6mnds0gb3q6" path="res://characters/main.tscn" id="5_btoec"]
+
+[node name="Level1" type="Node2D"]
+position = Vector2(216, 221)
+
+[node name="StaticBody2D" parent="." instance=ExtResource("1_bt44k")]
+position = Vector2(-362, 449)
+rotation = -0.033231724
+
+[node name="StaticBody2D4" parent="." instance=ExtResource("2_kx6l7")]
+position = Vector2(157, 86.00001)
+rotation = -0.12691665
+
+[node name="StaticBody2D2" parent="." instance=ExtResource("2_kx6l7")]
+position = Vector2(-466.99997, 168)
+rotation = 0.09782026
+
+[node name="StaticBody2D3" parent="." instance=ExtResource("3_n46q3")]
+position = Vector2(-238, -153.00002)
+rotation = 0.084588945
+
+[node name="Main" parent="." instance=ExtResource("5_btoec")]
+position = Vector2(-66, 344)
+
+[node name="Camera2D" type="Camera2D" parent="Main"]
+position = Vector2(-26, 54)
+rotation = -0.14070345
+
+[node name="Bomb2" parent="." instance=ExtResource("4_n46q3")]
+position = Vector2(836, -169)
+
+[node name="Bomb" parent="." instance=ExtResource("4_n46q3")]
+position = Vector2(-159, 126)

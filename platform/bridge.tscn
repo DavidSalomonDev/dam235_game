@@ -1,0 +1,128 @@
+[gd_scene load_steps=3 format=3 uid="uid://d2l5uak3hfjo7"]
+
+[ext_resource type="Texture2D" uid="uid://dib32xwok0nu7" path="res://assets/kenney/new_plataformer_pack/Sprites/Tiles/Default/terrain_dirt_block.png" id="1_8vaie"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ivbo3"]
+size = Vector2(1753, 59.5)
+
+[node name="StaticBody2D" type="StaticBody2D"]
+
+[node name="Bridge" type="Sprite2D" parent="."]
+position = Vector2(3, 1)
+texture = ExtResource("1_8vaie")
+
+[node name="Bridge9" type="Sprite2D" parent="Bridge"]
+position = Vector2(63, 0)
+texture = ExtResource("1_8vaie")
+
+[node name="Bridge10" type="Sprite2D" parent="Bridge"]
+position = Vector2(667, 0)
+texture = ExtResource("1_8vaie")
+
+[node name="Bridge2" type="Sprite2D" parent="Bridge/Bridge10"]
+position = Vector2(60, 0)
+texture = ExtResource("1_8vaie")
+
+[node name="Bridge3" type="Sprite2D" parent="Bridge/Bridge10"]
+position = Vector2(120, 0)
+texture = ExtResource("1_8vaie")
+
+[node name="Bridge4" type="Sprite2D" parent="Bridge/Bridge10"]
+position = Vector2(180, 0)
+texture = ExtResource("1_8vaie")
+
+[node name="Bridge5" type="Sprite2D" parent="Bridge/Bridge10"]
+position = Vector2(240, 0)
+texture = ExtResource("1_8vaie")
+
+[node name="Bridge6" type="Sprite2D" parent="Bridge/Bridge10"]
+position = Vector2(300, 0)
+texture = ExtResource("1_8vaie")
+
+[node name="Bridge7" type="Sprite2D" parent="Bridge/Bridge10"]
+position = Vector2(360, 0)
+texture = ExtResource("1_8vaie")
+
+[node name="Bridge8" type="Sprite2D" parent="Bridge/Bridge10"]
+position = Vector2(420, 0)
+texture = ExtResource("1_8vaie")
+
+[node name="Bridge9" type="Sprite2D" parent="Bridge/Bridge10"]
+position = Vector2(480, 0)
+texture = ExtResource("1_8vaie")
+
+[node name="Bridge11" type="Sprite2D" parent="Bridge"]
+position = Vector2(1209, 0)
+texture = ExtResource("1_8vaie")
+
+[node name="Bridge2" type="Sprite2D" parent="Bridge/Bridge11"]
+position = Vector2(60, 0)
+texture = ExtResource("1_8vaie")
+
+[node name="Bridge3" type="Sprite2D" parent="Bridge/Bridge11"]
+position = Vector2(120, 0)
+texture = ExtResource("1_8vaie")
+
+[node name="Bridge4" type="Sprite2D" parent="Bridge/Bridge11"]
+position = Vector2(180, 0)
+texture = ExtResource("1_8vaie")
+
+[node name="Bridge5" type="Sprite2D" parent="Bridge/Bridge11"]
+position = Vector2(240, 0)
+texture = ExtResource("1_8vaie")
+
+[node name="Bridge6" type="Sprite2D" parent="Bridge/Bridge11"]
+position = Vector2(300, 0)
+texture = ExtResource("1_8vaie")
+
+[node name="Bridge7" type="Sprite2D" parent="Bridge/Bridge11"]
+position = Vector2(360, 0)
+texture = ExtResource("1_8vaie")
+
+[node name="Bridge8" type="Sprite2D" parent="Bridge/Bridge11"]
+position = Vector2(420, 0)
+texture = ExtResource("1_8vaie")
+
+[node name="Bridge9" type="Sprite2D" parent="Bridge/Bridge11"]
+position = Vector2(480, 0)
+texture = ExtResource("1_8vaie")
+
+[node name="Bridge" type="Sprite2D" parent="Bridge"]
+position = Vector2(125, 0)
+texture = ExtResource("1_8vaie")
+
+[node name="Bridge2" type="Sprite2D" parent="Bridge/Bridge"]
+position = Vector2(60, 0)
+texture = ExtResource("1_8vaie")
+
+[node name="Bridge3" type="Sprite2D" parent="Bridge/Bridge"]
+position = Vector2(120, 0)
+texture = ExtResource("1_8vaie")
+
+[node name="Bridge4" type="Sprite2D" parent="Bridge/Bridge"]
+position = Vector2(180, 0)
+texture = ExtResource("1_8vaie")
+
+[node name="Bridge5" type="Sprite2D" parent="Bridge/Bridge"]
+position = Vector2(240, 0)
+texture = ExtResource("1_8vaie")
+
+[node name="Bridge6" type="Sprite2D" parent="Bridge/Bridge"]
+position = Vector2(300, 0)
+texture = ExtResource("1_8vaie")
+
+[node name="Bridge7" type="Sprite2D" parent="Bridge/Bridge"]
+position = Vector2(360, 0)
+texture = ExtResource("1_8vaie")
+
+[node name="Bridge8" type="Sprite2D" parent="Bridge/Bridge"]
+position = Vector2(420, 0)
+texture = ExtResource("1_8vaie")
+
+[node name="Bridge9" type="Sprite2D" parent="Bridge/Bridge"]
+position = Vector2(480, 0)
+texture = ExtResource("1_8vaie")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(852.5, 0.25)
+shape = SubResource("RectangleShape2D_ivbo3")

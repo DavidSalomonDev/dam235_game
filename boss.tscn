@@ -1,0 +1,143 @@
+[gd_scene load_steps=8 format=3 uid="uid://cfb1tqon3xpyh"]
+
+[ext_resource type="Texture2D" uid="uid://cyjg76n1pmb17" path="res://assets/kenney/new_plataformer_pack/Sprites/Tiles/Default/bomb.png" id="1_skx2t"]
+[ext_resource type="Texture2D" uid="uid://b30pkviafron" path="res://assets/kenney/new_plataformer_pack/Sprites/Enemies/Default/barnacle_attack_a.png" id="2_lnbgr"]
+[ext_resource type="Texture2D" uid="uid://c26uqunu0xoq6" path="res://assets/kenney/new_plataformer_pack/Sprites/Tiles/Default/block_red.png" id="3_o1i15"]
+
+[sub_resource type="Animation" id="Animation_we8h1"]
+resource_name = "rest"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("BarnacleAttackA/Hand:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.58),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(-9.066668, 21.333334), Vector2(18.666668, 21.333334)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("BarnacleAttackA/Hand/Bomb:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="Animation" id="Animation_kvofc"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("BarnacleAttackA/Hand:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(18.133337, 21.866667)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("BarnacleAttackA/Hand/Bomb:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="Animation" id="Animation_ef0k6"]
+resource_name = "throw"
+length = 1.5
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("BarnacleAttackA/Hand:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.31629243, 0.31861812, 0.83957034, 1.2884265),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(18.133, 12), Vector2(51.52616, 24.153912), Vector2(1.1856136, -40.95208), Vector2(-54.36258, 6.2497673)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("BarnacleAttackA/Hand/Bomb:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.33333334, 1.2884265),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ry61v"]
+_data = {
+&"RESET": SubResource("Animation_kvofc"),
+&"rest": SubResource("Animation_we8h1"),
+&"throw": SubResource("Animation_ef0k6")
+}
+
+[node name="Boss" type="Node2D"]
+
+[node name="Bomb" type="Sprite2D" parent="."]
+position = Vector2(-82, 9.999998)
+texture = ExtResource("1_skx2t")
+
+[node name="Bomb2" type="Sprite2D" parent="."]
+position = Vector2(-36, 10.321)
+texture = ExtResource("1_skx2t")
+
+[node name="Bomb3" type="Sprite2D" parent="."]
+position = Vector2(-129, 10.321)
+texture = ExtResource("1_skx2t")
+
+[node name="Bomb4" type="Sprite2D" parent="."]
+position = Vector2(-113, -43)
+texture = ExtResource("1_skx2t")
+
+[node name="Bomb5" type="Sprite2D" parent="."]
+position = Vector2(-68, -43)
+texture = ExtResource("1_skx2t")
+
+[node name="Bomb6" type="Sprite2D" parent="."]
+position = Vector2(-91.000015, -91)
+texture = ExtResource("1_skx2t")
+
+[node name="BarnacleAttackA" type="Sprite2D" parent="."]
+position = Vector2(3.3660069, 4.3205013)
+scale = Vector2(-1.1521528, 1.2287657)
+texture = ExtResource("2_lnbgr")
+
+[node name="Hand" type="Sprite2D" parent="BarnacleAttackA"]
+position = Vector2(18.133337, 21.866667)
+scale = Vector2(-0.19499998, 0.19074014)
+texture = ExtResource("3_o1i15")
+
+[node name="Bomb" type="Sprite2D" parent="BarnacleAttackA/Hand"]
+visible = false
+position = Vector2(220.87183, 96.00986)
+scale = Vector2(5, 5)
+texture = ExtResource("1_skx2t")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_ry61v")
+}

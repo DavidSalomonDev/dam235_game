@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://4q0vllxdiar5"]
+
+[ext_resource type="Texture2D" uid="uid://cyjg76n1pmb17" path="res://assets/kenney/new_plataformer_pack/Sprites/Tiles/Default/bomb.png" id="1_jkjof"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ko8bv"]
+radius = 30.066593
+
+[node name="Bomb" type="RigidBody2D"]
+
+[node name="Bomb" type="Sprite2D" parent="."]
+position = Vector2(2, -5)
+texture = ExtResource("1_jkjof")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(4, 2)
+shape = SubResource("CircleShape2D_ko8bv")
